@@ -4,6 +4,8 @@
     "labels": {
         "uuid": "Uuid",
         "name": "Name",    
+        "tin": "TIN",    
+        "uic": "UIC",    
         "date": "Created",      
         "status": "Status",
         "updated": "Updated",

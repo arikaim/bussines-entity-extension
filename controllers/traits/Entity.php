@@ -43,6 +43,11 @@ trait Entity
             return null;
         }
             
+        $entity->update([
+            'uic' => $data->get('uic',null),
+            'tin' => $data->get('tin',null)
+        ]);
+
         return $entity;
     }
 

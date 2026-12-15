@@ -63,6 +63,8 @@ class Entity extends Model
         'seller',
         'note',
         'age',
+        'uic',
+        'tin',
         'date_created',
         'date_updated',
         'date_deleted'       
@@ -203,6 +205,16 @@ class Entity extends Model
         $query = $query->ignoreCase('name',$name,'=');
 
         return (empty($user_id) == false) ? $query->userQuery($userId) : $query;           
+    }
+
+    /**
+     * Entity uic query
+     * @param mixed $query
+     * @param mixed $uic
+     */
+    public function scopeUicQuery($query, $uic)
+    {
+        return $query->ignoreCase('uic',$uic,'=');
     }
 
     /**

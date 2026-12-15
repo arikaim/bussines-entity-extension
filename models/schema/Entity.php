@@ -46,13 +46,19 @@ class Entity extends Schema
         $table->boolean('seller')->nullable(true);         
         $table->integer('age')->nullable(true);
         $table->text('note')->nullable(true);         
-
+        // new 
+        $table->string('uic')->nullable(true);
+        $table->string('tin')->nullable(true);
+     
         $table->dateCreated();
         $table->dateUpdated();
         $table->dateDeleted();
         // index     
         $table->index(['type','user_id']);
-        $table->unique(['name','user_id']);          
+        $table->unique(['name','user_id']);     
+
+        $table->unique(['uic','user_id']);          
+        $table->unique(['tin','user_id']);          
     }
 
     /**
@@ -62,7 +68,15 @@ class Entity extends Schema
      * @return void
      */
     public function update($table) 
-    {       
+    {    
+        if ($this->hasColumn('tin') == false) {
+            $table->string('tin')->nullable(true);
+        } 
+
+        if ($this->hasColumn('uic') == false) {
+            $table->string('uic')->nullable(true);
+        } 
+
         if ($this->hasColumn('parent_id') == false) {
             $table->parentId();
         } 

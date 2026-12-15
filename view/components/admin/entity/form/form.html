@@ -17,13 +17,40 @@
         </label>
         <input 
             class="{{ theme.form.input }}"
-            role="empty" 
+            rule="empty" 
             type="text" 
             name="name" 
             id="name" 
             {{ fields.name.placeholder|attr('placeholder') }} 
             value="{{ entity.name }}">  
     </div>    
+    <div class="{{ theme.form.fields }}">
+        <div class="w-full {{ theme.form.filed }}">
+            <label class="{{ theme.form.label }}">
+                {{ fields.uic.label }}
+            </label>
+            <input 
+                class="{{ theme.form.input }}"          
+                type="text" 
+                name="uic" 
+                id="uic" 
+                {{ fields.uic.placeholder|attr('placeholder') }} 
+                value="{{ entity.uic }}">  
+        </div>    
+        <div class="w-full {{ theme.form.filed }}">
+            <label class="{{ theme.form.label }}">
+                {{ fields.tin.label }}
+            </label>
+            <input 
+                class="{{ theme.form.input }}"          
+                type="text" 
+                name="tin" 
+                id="tin" 
+                {{ fields.tin.placeholder|attr('placeholder') }} 
+                value="{{ entity.tin }}">  
+        </div>    
+    </div>
+   
     <div class="mt-4">
         <div class="{{ theme.form.filed }}">
             <div class="{{ theme.form.space }} entity-type-radio" id="person_type">

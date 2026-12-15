@@ -4,6 +4,14 @@
             "label": "Name",
             "placeholder": "Enter name"
         },
+        "uic": {
+            "label": "UIC",
+            "placeholder": "Enter Unified Identification Code"
+        },
+        "tin": {
+            "label": "TIN",
+            "placeholder": "Enter Tax Identification Number"
+        },
         "person": {
             "label": "Person"
         },
